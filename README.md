@@ -52,3 +52,6 @@ MADAR aims to contribute to smarter crowd management at large-scale events by co
 - Deem Abdulhakim Almoqhim
 - Juman Jammaz Aljammaz
 - Hour Saud Alotaibi
+  
+## Our Supervisor
+Dr. Afnan Alhassan
